@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Verdana Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./css/contact.css"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">
+    <span class="logo-mark"></span>Verdana Studio
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">About & Services</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="services.html">About & Services</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="contact-layout">
+
+  <!-- LEFT: INFO -->
+  <div class="contact-info fade-up visible">
+    <div>
+      <div class="info-eyebrow">Get in Touch</div>
+      <h1>Let's<br><em>Talk</em></h1>
+      <p>We'd love to hear about your project. Reach out through the form or using any of the details below — we'll respond within one business day.</p>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">✉</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:hello@verdanastudio.co.za">hello@verdanastudio.co.za</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">☏</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value"><a href="tel:+27110000000">+27 11 000 0000</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">◎</div>
+          <div>
+            <div class="contact-label">Studio</div>
+            <div class="contact-value">12 Maude Street, Sandton<br>Johannesburg, 2196</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">◷</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Mon – Fri: 8:30 – 17:30<br>Sat: By appointment</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a href="#" class="social-btn" title="Instagram">in</a>
+        <a href="#" class="social-btn" title="LinkedIn">Li</a>
+        <a href="#" class="social-btn" title="Pinterest">Pi</a>
+        <a href="#" class="social-btn" title="Houzz">Hz</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: FORM -->
+  <div class="contact-form-wrap fade-up visible">
+    <div id="formWrap">
+      <div class="form-eyebrow">New Project Enquiry</div>
+      <h2>Tell Us About Your Project</h2>
+      <p>Fill in the details below and a member of our team will be in touch to arrange a complimentary consultation.</p>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label>First Name</label>
+          <input type="text" placeholder="Sipho" id="fname"/>
+        </div>
+        <div class="form-field">
+          <label>Last Name</label>
+          <input type="text" placeholder="Khumalo" id="lname"/>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label>Email Address</label>
+          <input type="email" placeholder="sipho@example.com" id="email"/>
+        </div>
+        <div class="form-field">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+27 82 000 0000" id="phone"/>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label>Project Type</label>
+        <select id="project-type">
+          <option value="" disabled selected>Select a service</option>
+          <option>Residential Interior Design</option>
+          <option>Commercial Interior Design</option>
+          <option>Space Planning & Architecture</option>
+          <option>Furniture & Art Curation</option>
+          <option>Full Project (Multiple Services)</option>
+        </select>
+      </div>
+
+      <div class="form-field">
+        <label>Approximate Budget</label>
+        <div class="budget-options">
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b1" value="Under R200k"/>
+            <label for="b1">Under R200k</label>
+          </div>
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b2" value="R200k – R500k"/>
+            <label for="b2">R200k – R500k</label>
+          </div>
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b3" value="R500k – R1M"/>
+            <label for="b3">R500k – R1M</label>
+          </div>
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b4" value="R1M – R3M"/>
+            <label for="b4">R1M – R3M</label>
+          </div>
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b5" value="R3M+"/>
+            <label for="b5">R3M+</label>
+          </div>
+          <div class="budget-opt">
+            <input type="radio" name="budget" id="b6" value="Unsure"/>
+            <label for="b6">Not Sure Yet</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label>Tell Us About Your Project</label>
+        <textarea placeholder="Describe your space, what you'd like to achieve, and any specific requirements…" id="message"></textarea>
+      </div>
+
+      <button class="submit-btn" onclick="submitForm()">Send Enquiry →</button>
+      <p class="form-note">By submitting this form you agree to be contacted by our team. We never share your details with third parties.</p>
+    </div>
+
+    <!-- SUCCESS -->
+    <div class="success-msg" id="successMsg">
+      <div class="success-icon">✓</div>
+      <h3>Message Received</h3>
+      <p>Thank you for reaching out. A member of the Verdana Studio team will be in touch within one business day to discuss your project.</p>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM STRIP -->
+<div class="bottom-strip">
+  <span class="strip-text">Prefer to email directly?</span>
+  <a href="mailto:hello@verdanastudio.co.za" class="strip-email">hello@verdanastudio.co.za</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><span class="logo-mark"></span>Verdana Studio</div>
+  <span>© 2025 Verdana Studio. All rights reserved.</span>
+</footer>
+
+<script>
+  function submitForm() {
+    const email = document.getElementById('email').value;
+    const fname = document.getElementById('fname').value;
+    if (!fname || !email) {
+      alert('Please fill in at least your name and email.');
+      return;
+    }
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('successMsg').classList.add('show');
+  }
+
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
